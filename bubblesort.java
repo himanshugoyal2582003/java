@@ -26,7 +26,7 @@ class Bubblesort {
         }
 
 
-        Collections.;
+        Collections.sort(list);
 
 
 
